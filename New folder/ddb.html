@@ -1,0 +1,9 @@
+<script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+<script>
+  netlifyIdentity.on("login", user => {
+    console.log("User logged in:", user);
+  });
+  netlifyIdentity.on("logout", () => {
+    console.log("Logged out");
+  });
+</script>
